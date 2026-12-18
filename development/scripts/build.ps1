@@ -39,7 +39,6 @@ try {
     if (Test-Path -LiteralPath $backupInternal) {
         Remove-Item -LiteralPath $backupInternal -Recurse -Force
     }
-    Copy-Item -LiteralPath (Join-Path $developmentRoot 'docs\USER_GUIDE.md') -Destination (Join-Path $applicationRoot '使用说明.md') -Force
     if (-not (Test-Path -LiteralPath $runtimeExe)) { throw 'LucidGraph executable missing after copy' }
     $resolvedStage = (Resolve-Path -LiteralPath $stageRoot).Path
     if ($resolvedStage -ne [IO.Path]::GetFullPath((Join-Path $developmentRoot 'work\build-stage'))) { throw 'Unexpected staging path' }

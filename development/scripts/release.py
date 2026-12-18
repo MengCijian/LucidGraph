@@ -33,7 +33,7 @@ for name in ('_internal','licenses'):
     if not folder.is_dir():raise RuntimeError(f'Missing runtime folder: {name}')
     for path in sorted(folder.rglob('*')):
         if path.is_file():add(path,PurePosixPath(path.relative_to(bundle).as_posix()))
-add(root/'docs/DISTRIBUTION_GUIDE.md',PurePosixPath('使用说明.md'))
+add(bundle/'README.md',PurePosixPath('README.md'))
 demo=bundle/'samples/VO2_热滞回线_模拟.csv';metadata=root/'assets/vo2_sample.json'
 info=json.loads(metadata.read_text(encoding='utf-8'))
 if not info['synthetic'] or sha256(demo)!=info['data_sha256']:
@@ -43,7 +43,7 @@ add(metadata,PurePosixPath('samples/VO2_热滞回线_模拟.json'))
 waterfall_demo=bundle/'samples/变温拉曼光谱_3D瀑布_模拟.csv'
 if waterfall_demo.is_file():
     add(waterfall_demo,PurePosixPath('samples/变温拉曼光谱_3D瀑布_模拟.csv'))
-add(root/'docs/DISTRIBUTION_SAMPLE.md',PurePosixPath('samples/README.md'))
+add(bundle/'samples/README.md',PurePosixPath('samples/README.md'))
 names=[str(name) for _,name in entries]
 if len(names)!=len(set(names)):raise RuntimeError('Duplicate archive entry')
 temporary=archive.with_name(archive.name+'.partial-'+uuid.uuid4().hex)
@@ -60,7 +60,7 @@ except BaseException:
     raise
 manifest={'version':__version__,'archive':str(archive),'archive_bytes':archive.stat().st_size,
           'unpacked_bytes':sum(file['bytes'] for file in files),'sha256':sha256(archive),'files':files,
-          'allowed_top_level':['LucidGraph.exe','_internal','samples','licenses','使用说明.md'],
+          'allowed_top_level':['LucidGraph.exe','_internal','samples','licenses','README.md'],
           'official_demo_only':True,'user_data_included':False,'development_included':False}
 reports=root/'releases';reports.mkdir(exist_ok=True)
 (reports/'manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2),encoding='utf-8')

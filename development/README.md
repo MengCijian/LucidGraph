@@ -18,7 +18,7 @@ powershell -ExecutionPolicy Bypass -File scripts\build.ps1
 .\.venv\Scripts\python.exe scripts\verify_core.py --exe ..\LucidGraph.exe
 ```
 
-日常构建只更新上一级的 LucidGraph.exe、_internal、licenses 和使用说明，保留唯一的 data 和 samples；中间产物集中在 development/work，不生成 ZIP。需要分发时显式运行 scripts/release.py --zip，仅打包运行必需文件，不包含 development 或任务数据。scripts/write_validation.py 更新当前调试记录和截图。
+日常构建只更新上一级的 LucidGraph.exe、_internal 和 licenses，使用说明统一维护在根目录 README.md，保留唯一的 data 和 samples；中间产物集中在 development/work，不生成 ZIP。需要分发时显式运行 scripts/release.py --zip，仅打包运行必需文件，不包含 development 或任务数据。
 
 ## 数据与范围
 
@@ -67,4 +67,4 @@ AutoViz：https://github.com/AutoViML/AutoViz
 
 ## 项目维护
 
-程序根目录仅放 LucidGraph.exe、_internal、data、samples、licenses、使用说明.md 和 development。原 dist/LucidGraph 层级已取消，历史任务合并至根目录 data/jobs。源码、嵌入式 Python、开发环境、脚本、测试和构建工作目录集中在 development；源码资源位于 development/assets，打包后的资源由 _internal 提供。开发与运行依赖承担不同用途，不能互删。data/jobs 不纳入自动精简。
+程序根目录仅放 LucidGraph.exe、_internal、data、samples、licenses、README.md 和 development。原 dist/LucidGraph 层级已取消，历史任务合并至根目录 data/jobs。源码、嵌入式 Python、开发环境、脚本、测试和构建工作目录集中在 development；源码资源位于 development/assets，打包后的资源由 _internal 提供。开发与运行依赖承担不同用途，不能互删。data/jobs 不纳入自动精简。

@@ -21,7 +21,7 @@ with zipfile.ZipFile(archive) as package:
         assert (destination/name).resolve().is_relative_to(destination.resolve()),name
         assert not any(part in ('.git','.venv','.runtime','development','data','__pycache__') for part in parts[:2]),name
     assert {name for name in package.namelist() if name.startswith('LucidGraph/samples/')}=={
-        'LucidGraph/samples/README.md','LucidGraph/samples/VO2_热滞回线_模拟.csv','LucidGraph/samples/VO2_热滞回线_模拟.json'}
+        'LucidGraph/samples/README.md','LucidGraph/samples/VO2_热滞回线_模拟.csv','LucidGraph/samples/VO2_热滞回线_模拟.json','LucidGraph/samples/变温拉曼光谱_3D瀑布_模拟.csv'}
     package.extractall(destination)
 for name,file in expected.items():
     path=destination/name
