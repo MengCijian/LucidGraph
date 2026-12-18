@@ -1,0 +1,12 @@
+{
+  "synthetic": true,
+  "title": "VO₂ 薄膜热滞回线（模拟数据）",
+  "description": "仅用于演示，不是真实实验测量。数值与转变温度均为人工预设。",
+  "rows": 302,
+  "x": "温度（°C）",
+  "y": "电阻（Ω）",
+  "group": "过程",
+  "parameters": {"heating_center_C": 70.0, "cooling_center_C": 64.0, "width_C": 1.6},
+  "qualitative_reference": "https://www.nature.com/articles/s41598-018-25656-6",
+  "data_sha256": "7d3b89b06dea1f8ee56b391c14a3cbf9ca9be1c69047017b1d5b3913b6525915"
+}

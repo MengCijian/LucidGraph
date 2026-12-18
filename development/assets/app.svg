@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>LucidGraph</title>
+  <defs>
+    <linearGradient id="q_bright" x1="50" y1="200" x2="220" y2="24" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0E7C70"/>
+      <stop offset="52%" stop-color="#17A393"/>
+      <stop offset="100%" stop-color="#35D2BF"/>
+    </linearGradient>
+    <linearGradient id="q_deep" x1="60" y1="192" x2="218" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#074F49"/>
+      <stop offset="100%" stop-color="#0F8275"/>
+    </linearGradient>
+    <linearGradient id="q_wave" x1="20" y1="218" x2="236" y2="178" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22B8A6"/>
+      <stop offset="55%" stop-color="#11867A"/>
+      <stop offset="100%" stop-color="#28C3B0"/>
+    </linearGradient>
+    <linearGradient id="q_gold" x1="128" y1="90" x2="162" y2="124" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDE394"/>
+      <stop offset="100%" stop-color="#DF8A2B"/>
+    </linearGradient>
+  </defs>
+  <!-- 底部灵动流光波纹曲线（无外框异形） -->
+  <path d="M 22 212 C 62 212, 76 176, 118 197 C 158 216, 194 210, 234 182" fill="none" stroke="url(#q_wave)" stroke-width="20" stroke-linecap="round"/>
+  <!-- 斜掠羽笔主翼（通透翡翠折面） -->
+  <path d="M 58 182 C 66 116, 120 46, 222 20 C 208 80, 172 136, 126 158 L 58 182 Z" fill="url(#q_bright)"/>
+  <!-- 羽笔暗面折翼（深矿石青，立体几何折光） -->
+  <path d="M 58 182 L 204 38 C 190 106, 152 154, 88 178 Z" fill="url(#q_deep)" fill-opacity="0.84"/>
+  <!-- 羽笔高光缝与琥珀金笔眼 -->
+  <path d="M 60 180 L 138 102" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="145" cy="95" r="17" fill="url(#q_gold)"/>
+  <circle cx="145" cy="95" r="6" fill="#FFFFFF"/>
+</svg>

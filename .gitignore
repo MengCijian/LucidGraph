@@ -1,0 +1,36 @@
+# Environments and generated files
+.venv/
+.runtime/
+.bootstrap/
+.cache/
+__pycache__/
+*.py[cod]
+*.log
+build/
+dist/
+work/
+releases/
+/_internal/
+/LucidGraph.exe
+/使用说明.md
+
+# Local tasks, imported data, and private samples
+/data/
+/samples/*
+!/samples/README.md
+!/samples/VO2_热滞回线_模拟.csv
+!/samples/VO2_热滞回线_模拟.json
+!/samples/变温拉曼光谱_3D瀑布_模拟.csv
+
+# Credentials and machine-specific settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
